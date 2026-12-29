@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Angular build & cache
+frontend/dist/
+frontend/.angular/
+frontend/tmp/
+
+# Backend build & runtime
+backend/dist/
+backend/.turbo/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+
+# DOCS
+docs/
