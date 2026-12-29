@@ -3,7 +3,6 @@ import {
   LucideCar,
   LucideClipboardCheck,
   LucideFileText,
-  LucideRefreshCw,
   LucideWallet,
 } from '@lucide/angular';
 import { HealthApiService, HealthData } from '../../../core/services/health-api.service';
@@ -15,7 +14,6 @@ import { HealthApiService, HealthData } from '../../../core/services/health-api.
     LucideClipboardCheck,
     LucideFileText,
     LucideWallet,
-    LucideRefreshCw,
   ],
   templateUrl: './home.html',
 })
