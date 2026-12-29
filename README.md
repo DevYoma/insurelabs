@@ -80,6 +80,7 @@ Start the frontend and backend using their configured development scripts.
 
 > Exact commands will be updated when the application structure and package scripts are established.
 
+<!--
 ## Environment Variables
 
 Expected configuration includes:
@@ -112,6 +113,7 @@ Never commit actual credentials or secrets to version control.
 | LEARNING_LOG.md         | Learning record                                 |
 | DAILY_UPDATES.md        | Daily development updates                       |
 | DESIGN_SYSTEM.md        | Visual design guidelines                        |
+-->
 
 ## Important Note
 
