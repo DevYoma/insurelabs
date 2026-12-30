@@ -4,12 +4,15 @@ import { openapi } from '@elysiajs/openapi';
 import { env } from './config/env';
 import { fail, ok } from './common/response';
 import { checkDatabaseConnection } from './db';
+import { auth } from './modules/auth/auth.config';
+import { authRoutes } from './modules/auth/routes';
 
 const app = new Elysia({ prefix: '/api/v1' })
   .use(
     cors({
       origin: env.corsOrigin,
       credentials: true,
+      allowedHeaders: ['Content-Type', 'Authorization'],
     })
   )
   .use(
@@ -22,7 +25,10 @@ const app = new Elysia({ prefix: '/api/v1' })
           description:
             'Simulated motor insurance management platform REST API (ElysiaJS + Drizzle ORM + Neon PostgreSQL).',
         },
-        tags: [{ name: 'System', description: 'API status and health checks' }],
+        tags: [
+          { name: 'System', description: 'API status and health checks' },
+          { name: 'Auth', description: 'Authentication and session endpoints' },
+        ],
       },
     })
   )
@@ -40,6 +46,10 @@ const app = new Elysia({ prefix: '/api/v1' })
     console.error('[API Error]', error);
     set.status = 500;
     return fail('INTERNAL_SERVER_ERROR', 'An unexpected error occurred.');
+  })
+  .use(authRoutes)
+  .all('/auth/*', ({ request }) => auth.handler(request), {
+    detail: { hide: true },
   })
   .get(
     '/',

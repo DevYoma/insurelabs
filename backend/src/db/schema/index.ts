@@ -1,2 +1,3 @@
-// Database schema tables will be exported from here as each phase is implemented.
-export {};
+export * from './auth';
+export * from './users';
+export * from './wallets';

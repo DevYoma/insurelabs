@@ -9,12 +9,14 @@
     "db:migrate": "drizzle-kit migrate",
     "db:push": "drizzle-kit push",
     "db:studio": "drizzle-kit studio",
-    "db:check": "bun run src/db/check.ts"
+    "db:check": "bun run src/db/check.ts",
+    "db:seed": "bun run src/db/seed.ts"
   },
   "dependencies": {
     "@elysiajs/cors": "^1.4.3",
     "@elysiajs/openapi": "^1.4.17",
     "@neondatabase/serverless": "^1.2.2",
+    "better-auth": "^1.7.32",
     "drizzle-orm": "^0.45.4",
     "elysia": "latest"
   },
