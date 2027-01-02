@@ -13,7 +13,6 @@ frontend/tmp/
 
 # Backend build & runtime
 backend/dist/
-backend/api/
 backend/.turbo/
 
 # Logs
