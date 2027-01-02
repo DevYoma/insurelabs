@@ -13,6 +13,7 @@ frontend/tmp/
 
 # Backend build & runtime
 backend/dist/
+backend/api/
 backend/.turbo/
 
 # Logs
@@ -30,4 +31,6 @@ Thumbs.db
 
 
 # DOCS
+# Local-only notes & docs
+samuelQuestions.md
 docs/
